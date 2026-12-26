@@ -20,5 +20,6 @@ print(result)
 # # Commit changes
 # git commit -m "Add basic calculator functions"
 
-# # Check commit history
+# # Check commit history 
 # git log --oneline
+                                            
