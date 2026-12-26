@@ -20,7 +20,10 @@ wheels/
 .installed.cfg
 *.egg
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> 82da7aa9ff9e1eef96f2e175b9c6e559f4a8e589
 # Virtual environments
 .venv/
 venv/
